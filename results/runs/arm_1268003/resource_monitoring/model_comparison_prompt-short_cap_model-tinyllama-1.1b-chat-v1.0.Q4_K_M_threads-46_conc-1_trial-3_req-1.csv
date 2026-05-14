@@ -1,0 +1,3 @@
+timestamp_s,cpu_util_percent,mem_used_mb,mem_available_mb
+0.001,,3174.31,28965.75
+1.003,10.087173100871727,3206.62,28933.44

@@ -1,0 +1,43 @@
+Bootstrap: docker
+From: node:22-bookworm
+
+%environment
+    export DEBIAN_FRONTEND=noninteractive
+    export LC_ALL=C.UTF-8
+    export LANG=C.UTF-8
+    export LLAMA_BIN_DIR=/opt/llama.cpp/build/bin
+
+%post
+    set -eux
+
+    apt-get update
+    apt-get install -y --no-install-recommends \
+        build-essential \
+        ca-certificates \
+        cmake \
+        git \
+        pkg-config \
+        libopenblas-dev \
+        python3 \
+        python3-pip
+
+    rm -rf /var/lib/apt/lists/*
+
+    mkdir -p /workspace
+
+    git clone https://github.com/ggml-org/llama.cpp /opt/llama.cpp
+
+    cd /opt/llama.cpp/tools/server/webui
+    npm ci
+    npm run build
+
+    cmake -S /opt/llama.cpp -B /opt/llama.cpp/build \
+      -DCMAKE_BUILD_TYPE=Release \
+      -DGGML_RPC=ON \
+      -DGGML_BLAS=ON \
+      -DGGML_BLAS_VENDOR=OpenBLAS
+
+    cmake --build /opt/llama.cpp/build --config Release -j"$(nproc)"
+
+%runscript
+    exec bash "$@"

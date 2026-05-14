@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="980" height="520" viewBox="0 0 980 520">
+<style>
+text{font-family:Arial,Helvetica,sans-serif;font-size:12px;fill:#222}
+.title{font-size:18px;font-weight:700}
+.axis{stroke:#222;stroke-width:1}
+.grid{stroke:#ddd;stroke-width:1}
+.arm{fill:#2563eb;stroke:#2563eb}
+.x86{fill:#dc2626;stroke:#dc2626}
+.line{fill:none;stroke-width:2.5}
+</style>
+<text class="title" x="490.0" y="32" text-anchor="middle">Memoria por quantizacao</text>
+<line class="axis" x1="90" y1="430" x2="920" y2="430"/>
+<line class="axis" x1="90" y1="430" x2="90" y2="100"/>
+<line class="grid" x1="90" y1="430.0" x2="920" y2="430.0"/>
+<text x="82" y="434.0" text-anchor="end">0.0</text>
+<line class="grid" x1="90" y1="347.5" x2="920" y2="347.5"/>
+<text x="82" y="351.5" text-anchor="end">2384.3</text>
+<line class="grid" x1="90" y1="265.0" x2="920" y2="265.0"/>
+<text x="82" y="269.0" text-anchor="end">4768.6</text>
+<line class="grid" x1="90" y1="182.5" x2="920" y2="182.5"/>
+<text x="82" y="186.5" text-anchor="end">7152.9</text>
+<line class="grid" x1="90" y1="100.0" x2="920" y2="100.0"/>
+<text x="82" y="104.0" text-anchor="end">9537.2</text>
+<text x="45" y="265.0" text-anchor="middle" transform="rotate(-90 45 265.0)">MB</text>
+<rect class="arm" x="157.86111111111111" y="313.27194596630653" width="34" height="116.72805403369348"/>
+<text x="174.86111111111111" y="308.27194596630653" text-anchor="middle">3373.5</text>
+<rect class="x86" x="195.63888888888889" y="310.1741249322585" width="34" height="119.82587506774149"/>
+<text x="212.63888888888889" y="305.1741249322585" text-anchor="middle">3463.0</text>
+<text x="193.75" y="452" text-anchor="end" transform="rotate(-25 193.75 452)">Q2_K</text>
+<rect class="arm" x="365.3611111111111" y="255.8010693554905" width="34" height="174.1989306445095"/>
+<text x="382.3611111111111" y="250.8010693554905" text-anchor="middle">5034.4</text>
+<rect class="x86" x="403.1388888888889" y="143.90118313317168" width="34" height="286.0988168668283"/>
+<text x="420.1388888888889" y="138.90118313317168" text-anchor="middle">8268.4</text>
+<text x="401.25" y="452" text-anchor="end" transform="rotate(-25 401.25 452)">Q4_K_M</text>
+<rect class="arm" x="572.8611111111111" y="228.99934968867663" width="34" height="201.00065031132337"/>
+<text x="589.8611111111111" y="223.99934968867663" text-anchor="middle">5809.0</text>
+<rect class="x86" x="610.6388888888889" y="228.39102819101677" width="34" height="201.60897180898323"/>
+<text x="627.6388888888889" y="223.39102819101677" text-anchor="middle">5826.6</text>
+<text x="608.75" y="452" text-anchor="end" transform="rotate(-25 608.75 452)">Q5_K_M</text>
+<rect class="arm" x="780.3611111111111" y="136.34670679504245" width="34" height="293.65329320495755"/>
+<text x="797.3611111111111" y="131.34670679504245" text-anchor="middle">8486.7</text>
+<rect class="x86" x="818.1388888888889" y="135.3571428571429" width="34" height="294.6428571428571"/>
+<text x="835.1388888888889" y="130.3571428571429" text-anchor="middle">8515.3</text>
+<text x="816.25" y="452" text-anchor="end" transform="rotate(-25 816.25 452)">Q8_0</text>
+<rect class="arm" x="760" y="55" width="14" height="14"/><text x="780" y="67">ARM</text>
+<rect class="x86" x="830" y="55" width="14" height="14"/><text x="850" y="67">x86</text>
+</svg>

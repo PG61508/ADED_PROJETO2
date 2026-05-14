@@ -1,0 +1,55 @@
+{
+  "mandatory": [
+    {
+      "id": "short_cap",
+      "category": "short",
+      "prompt": "What is the capital of France?"
+    },
+    {
+      "id": "med_reasoning",
+      "category": "medium",
+      "prompt": "Explain the key differences between machine learning and deep learning, and provide an example of each."
+    },
+    {
+      "id": "long_transformers",
+      "category": "long",
+      "prompt": "The transformer architecture, introduced in the paper \"Attention is All You Need\" by Vaswani et al. in 2017, has become the foundation for most modern large language models. Unlike recurrent neural networks, which process sequences sequentially, transformers process all tokens in parallel using self-attention mechanisms. This allows better parallelisation during training and has proven more effective at capturing long-range dependencies in text. When deploying transformers for inference on CPU, the main bottlenecks are the model's large memory footprint and the repeated loading of weights during the decoding phase. Based on this context, what are the main challenges when running large transformer models on CPU-only systems, and how might quantisation help address these challenges?"
+    }
+  ],
+  "additional_short": [
+    { "id": "s1", "category": "short", "prompt": "Who wrote the play Romeo and Juliet?" },
+    { "id": "s2", "category": "short", "prompt": "What is the boiling point of water at sea level?" },
+    { "id": "s3", "category": "short", "prompt": "List the first five prime numbers." },
+    { "id": "s4", "category": "short", "prompt": "What is the distance from the Earth to the Moon?" },
+    { "id": "s5", "category": "short", "prompt": "Translate the phrase 'The weather is beautiful today' into Portuguese." },
+    { "id": "s6", "category": "short", "prompt": "Write a three-step recipe for making scrambled eggs." },
+    { "id": "s7", "category": "short", "prompt": "Who was the first person to walk on the moon?" },
+    { "id": "s8", "category": "short", "prompt": "Define the term 'photosynthesis' in one sentence." },
+    { "id": "s9", "category": "short", "prompt": "What is the square root of 144?" },
+    { "id": "s10", "category": "short", "prompt": "Name the three branches of the United States government." }
+  ],
+  "additional_medium": [
+    { "id": "m1", "category": "medium", "prompt": "Summarize the main benefits of a Mediterranean diet in one paragraph and explain why it is considered healthy." },
+    { "id": "m2", "category": "medium", "prompt": "Explain how a bicycle works to a five-year-old, focusing on the pedals, chain, and wheels." },
+    { "id": "m3", "category": "medium", "prompt": "Compare the pros and cons of remote work versus working in an office environment." },
+    { "id": "m4", "category": "medium", "prompt": "Describe the process of how a bill becomes a law in a democratic system." },
+    { "id": "m5", "category": "medium", "prompt": "Explain the concept of 'Supply and Demand' and how it affects the price of a product." },
+    { "id": "m6", "category": "medium", "prompt": "Provide a brief summary of the plot of the novel 'The Great Gatsby' and its main themes." },
+    { "id": "m7", "category": "medium", "prompt": "How does a solar panel generate electricity? Explain the photovoltaic effect simply." },
+    { "id": "m8", "category": "medium", "prompt": "Describe the three main states of matter—solid, liquid, and gas—with an example for each." },
+    { "id": "m9", "category": "medium", "prompt": "What are the primary environmental impacts of plastic pollution in the world's oceans?" },
+    { "id": "m10", "category": "medium", "prompt": "Explain the role of the mitochondria in a biological cell and why it is called the powerhouse." }
+  ],
+  "additional_long": [
+    { "id": "l1", "category": "long", "prompt": "Imagine you are a historian specializing in the Renaissance. Describe the profound impact of the invention of the printing press on 15th-century Europe. Focus your analysis on how it changed literacy rates among common people, how it facilitated the rapid spread of scientific and religious ideas, and how it eventually led to major social movements like the Reformation. Provide specific examples of how information was shared before and after this technological shift." },
+    { "id": "l2", "category": "long", "prompt": "Discuss the evolution of space exploration from the launch of Sputnik during the Cold War to the current Artemis missions. How have the goals of space agencies shifted from national prestige to international collaboration and commercial interests? Analyze the role of private companies like SpaceX and Blue Origin in this new era, and discuss the technical and ethical challenges of establishing a long-term human presence on Mars." },
+    { "id": "l3", "category": "long", "prompt": "Analyze the causes and consequences of the Industrial Revolution, beginning in Great Britain in the late 18th century. How did the transition from agrarian economies to industrialized manufacturing change the daily lives of workers and the structure of cities? Discuss the role of the steam engine and textile industry, the rise of labor unions, and the long-term environmental legacy that we are still dealing with in the context of modern climate change." },
+    { "id": "l4", "category": "long", "prompt": "Provide a detailed explanation of the theory of general relativity as proposed by Albert Einstein. How does it differ from Newtonian physics in its description of gravity? Explain the concept of spacetime curvature using the classic 'heavy ball on a trampoline' analogy. Furthermore, discuss the experimental evidence that has confirmed this theory, such as the bending of starlight during a solar eclipse and the detection of gravitational waves." },
+    { "id": "l5", "category": "long", "prompt": "Write an essay about the ethical implications of artificial intelligence in modern society. Focus on three main areas: the potential for bias in machine learning algorithms used for hiring or law enforcement, the economic impact of automation on the global workforce, and the philosophical question of whether a machine can ever truly possess consciousness. What steps should governments and tech companies take to ensure that AI is developed safely and equitably?" },
+    { "id": "l6", "category": "long", "prompt": "Describe the global impact of the Great Depression during the 1930s. What were the underlying economic vulnerabilities that led to the stock market crash of 1929? How did different nations respond to the crisis (e.g., the New Deal in the USA)? Discuss how the economic hardship contributed to the rise of totalitarian regimes in Europe and eventually paved the way for the outbreak of World War II." },
+    { "id": "l7", "category": "long", "prompt": "Explain the biological and ecological importance of biodiversity. Why are healthy ecosystems like coral reefs and tropical rainforests vital for human survival? Discuss the main drivers of current biodiversity loss, such as habitat destruction, invasive species, and overexploitation. Finally, propose three large-scale conservation strategies that could help mitigate this sixth mass extinction event." },
+    { "id": "l8", "category": "long", "prompt": "Detail the history and functioning of the global supply chain. How did the invention of the shipping container revolutionize international trade? Analyze the vulnerabilities of modern 'just-in-time' manufacturing systems, as seen during recent global disruptions. What are the logistical challenges of moving goods across continents, and how is technology like blockchain being used to improve transparency and efficiency?" },
+    { "id": "l9", "category": "long", "prompt": "Compare and contrast the philosophies of Stoicism and Epicureanism. How did each school of thought define 'the good life' and the pursuit of happiness? Discuss their differing views on the role of pleasure, the importance of civic duty, and the best way to handle personal suffering and the fear of death. How can these ancient Greek philosophies be applied to the stresses of 21st-century life?" },
+    { "id": "l10", "category": "long", "prompt": "Explain the science behind climate change, focusing on the greenhouse effect. Identify the primary greenhouse gases and their main sources from human activity. Discuss the observable effects of global warming, such as the melting of polar ice caps, the acidification of oceans, and the increasing frequency of extreme weather events. What are the key goals of international agreements like the Paris Accord, and why is the 1.5-degree Celsius target so critical?" }
+  ]
+}

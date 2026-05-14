@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="850" height="620" viewBox="0 0 850 620">
+<style>
+text{font-family:Arial,Helvetica,sans-serif;font-size:12px;fill:#222}
+.title{font-size:18px;font-weight:700}
+.axis{stroke:#222;stroke-width:1}
+.grid{stroke:#ddd;stroke-width:1}
+.arm{fill:#2563eb;stroke:#2563eb}
+.x86{fill:#dc2626;stroke:#dc2626}
+.ideal{stroke:#555;stroke-width:2;stroke-dasharray:6 5}
+</style>
+<text class="title" x="425.0" y="34" text-anchor="middle">TPOT previsto vs observado</text>
+<line class="axis" x1="95" y1="500" x2="745" y2="500"/>
+<line class="axis" x1="95" y1="500" x2="95" y2="120"/>
+<line class="grid" x1="95" y1="500.0" x2="745" y2="500.0"/>
+<line class="grid" x1="95.0" y1="500" x2="95.0" y2="120"/>
+<text x="87" y="504.0" text-anchor="end">0</text>
+<text x="95.0" y="518" text-anchor="middle">0</text>
+<line class="grid" x1="95" y1="424.0" x2="745" y2="424.0"/>
+<line class="grid" x1="225.0" y1="500" x2="225.0" y2="120"/>
+<text x="87" y="428.0" text-anchor="end">66</text>
+<text x="225.0" y="518" text-anchor="middle">66</text>
+<line class="grid" x1="95" y1="348.0" x2="745" y2="348.0"/>
+<line class="grid" x1="355.0" y1="500" x2="355.0" y2="120"/>
+<text x="87" y="352.0" text-anchor="end">131</text>
+<text x="355.0" y="518" text-anchor="middle">131</text>
+<line class="grid" x1="95" y1="272.0" x2="745" y2="272.0"/>
+<line class="grid" x1="485.0" y1="500" x2="485.0" y2="120"/>
+<text x="87" y="276.0" text-anchor="end">197</text>
+<text x="485.0" y="518" text-anchor="middle">197</text>
+<line class="grid" x1="95" y1="196.0" x2="745" y2="196.0"/>
+<line class="grid" x1="615.0" y1="500" x2="615.0" y2="120"/>
+<text x="87" y="200.0" text-anchor="end">262</text>
+<text x="615.0" y="518" text-anchor="middle">262</text>
+<line class="grid" x1="95" y1="120.0" x2="745" y2="120.0"/>
+<line class="grid" x1="745.0" y1="500" x2="745.0" y2="120"/>
+<text x="87" y="124.0" text-anchor="end">328</text>
+<text x="745.0" y="518" text-anchor="middle">328</text>
+<line class="ideal" x1="95" y1="500" x2="745" y2="120"/>
+<text x="725" y="138" text-anchor="end">observado = previsto</text>
+<circle class="arm" cx="126.5" cy="433.6" r="5"/>
+<text x="134.5" y="424.6">Llama 8B Q2_K arm</text>
+<circle class="arm" cx="143.8" cy="414.6" r="5"/>
+<text x="151.8" y="405.6">Llama 8B Q4_K_M arm</text>
+<circle class="arm" cx="151.9" cy="281.8" r="5"/>
+<text x="159.9" y="272.8">Llama 8B Q5_K_M arm</text>
+<circle class="arm" cx="179.7" cy="417.2" r="5"/>
+<text x="187.7" y="408.2">Llama 8B Q8_0 arm</text>
+<circle class="x86" cx="137.0" cy="363.8" r="5"/>
+<text x="145.0" y="372.8">Llama 8B Q2_K x86</text>
+<circle class="x86" cx="160.1" cy="351.8" r="5"/>
+<text x="168.1" y="360.8">Llama 8B Q4_K_M x86</text>
+<circle class="x86" cx="170.8" cy="255.8" r="5"/>
+<text x="178.8" y="264.8">Llama 8B Q5_K_M x86</text>
+<circle class="x86" cx="207.9" cy="169.6" r="5"/>
+<text x="215.9" y="178.6">Llama 8B Q8_0 x86</text>
+<text x="420.0" y="586" text-anchor="middle">TPOT previsto (ms/token)</text>
+<text x="30" y="310.0" text-anchor="middle" transform="rotate(-90 30 310.0)">TPOT observado (ms/token)</text>
+<circle class="arm" cx="635" cy="58" r="5"/><text x="650" y="62">ARM</text>
+<circle class="x86" cx="705" cy="58" r="5"/><text x="720" y="62">x86</text>
+</svg>

@@ -1,0 +1,9 @@
+node_arch,model,model_label,model_size_gb,bandwidth_gbps,predicted_tpot_ms,observed_tpot_ms,observed_over_predicted
+arm,Meta-Llama-3.1-8B-Instruct-Q2_K.gguf,Llama 8B Q2_K,3.179136,200.000000,15.895682,57.231900,3.600468
+arm,Meta-Llama-3.1-8B-Instruct-Q4_K_M.gguf,Llama 8B Q4_K_M,4.920739,200.000000,24.603696,73.678600,2.994615
+arm,Meta-Llama-3.1-8B-Instruct-Q5_K_M.gguf,Llama 8B Q5_K_M,5.732992,200.000000,28.664962,188.187100,6.565057
+arm,Meta-Llama-3.1-8B-Instruct-Q8_0.gguf,Llama 8B Q8_0,8.540776,200.000000,42.703879,71.399000,1.671956
+x86,Meta-Llama-3.1-8B-Instruct-Q2_K.gguf,Llama 8B Q2_K,3.179136,150.000000,21.194243,117.461000,5.542118
+x86,Meta-Llama-3.1-8B-Instruct-Q4_K_M.gguf,Llama 8B Q4_K_M,4.920739,150.000000,32.804928,127.841400,3.897018
+x86,Meta-Llama-3.1-8B-Instruct-Q5_K_M.gguf,Llama 8B Q5_K_M,5.732992,150.000000,38.219949,210.587100,5.509874
+x86,Meta-Llama-3.1-8B-Instruct-Q8_0.gguf,Llama 8B Q8_0,8.540776,150.000000,56.938506,284.987600,5.005182
